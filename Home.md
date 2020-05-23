@@ -1,7 +1,7 @@
 Scammer Design Documents
 
 * [MVP List](https://github.com/aklee2106/Scammer/wiki/MVP-List)
-* [https://github.com/aklee2106/Scammer/wiki/Schema](Schema)
+* [Schema](https://github.com/aklee2106/Scammer/wiki/Schema)
 * Sample State
 * Frontend routes and components
 * Backend routes
