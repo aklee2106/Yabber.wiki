@@ -1,5 +1,6 @@
 Scammer Design Documents
 
+* [About](https://github.com/aklee2106/Scammer/wiki/About)
 * [MVP List](https://github.com/aklee2106/Scammer/wiki/MVP-List)
 * [Schema](https://github.com/aklee2106/Scammer/wiki/Schema)
 * Sample State
