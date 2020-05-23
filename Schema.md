@@ -1,4 +1,4 @@
-## Posgres Database Schema
+## Postgres Database Schema
 
 ### `users`
 
@@ -11,3 +11,18 @@
 | `session_token`   | string    | not null, indexed,unique  |
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
+### `posts`
+
+
+
+### `groups`
+
+### `likes
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | string    | not null, indexed, foreign key |
+| `post_id`    | string    | not null, indexed, foreign key |
+| `created_at` | string    | not null                       |
+| `updated_at` | string    | not null                       |
