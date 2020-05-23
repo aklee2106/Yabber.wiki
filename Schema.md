@@ -13,16 +13,28 @@
 | `updated_at`      | datetime  | not null                  |
 
 ### `posts`
-
+| column name      | data type | details               |
+|------------------|-----------|-----------------------|
+| `id`             | integer   | not null, primary key |
+| `user_id`        | integer   | not null, foreign key |
+| `parent_post_id` | integer   | foreign key           |
+| `group_id        | integer   | foreign key           |
+| `created_at`     | string    | not null              |
+| `updated_at`     | string    | not null              |
 
 
 ### `groups`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `created_at` | string    | not null              |
+| `updated_at` | string    | not null              |
 
 ### `likes`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `user_id`    | string    | not null, indexed, foreign key |
-| `post_id`    | string    | not null, indexed, foreign key |
+| `user_id`    | integer    | not null, indexed, foreign key |
+| `post_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | string    | not null                       |
 | `updated_at` | string    | not null                       |
