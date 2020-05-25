@@ -3,6 +3,7 @@
 1) New account creation, login, and guest/demo login
 2) A production README
 3) Hosting on Heroku
+
 4) Discovery Feed
 * Use the Discovery feed to see what team members are posting. Stay on top of what matters, and build on existing work.
 5) Groups
