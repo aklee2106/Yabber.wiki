@@ -15,4 +15,4 @@
 
 ## About
 
-Yakker is the new way to collaborate and engage across your company. Start conversations, share knowledge, and build robust communities. 
+Yakker is the new way to collaborate and engage across your company. Start conversations, share knowledge, and build robust communities.
