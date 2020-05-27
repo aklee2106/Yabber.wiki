@@ -31,6 +31,7 @@
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
 | `name`       | string.   | not null               |  
+| `About`       | string.   | not null                       |  
 | `admin_id`   | integer.  | not null, indexed, foreign key| 
 | `created_at` | string    | not null              |
 | `updated_at` | string    | not null              |
