@@ -30,6 +30,7 @@
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
+| `name`       | string.   | not null               |  
 | `admin_id`   | integer.  | not null, indexed, foreign key| 
 | `created_at` | string    | not null              |
 | `updated_at` | string    | not null              |
@@ -37,8 +38,7 @@
 ### `likes`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, primary key          |
-| `name`       | string.   | not null                       |   
+| `id`         | integer   | not null, primary key          |  
 | `user_id`    | integer    | not null, indexed, foreign key |
 | `post_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | string    | not null                       |
