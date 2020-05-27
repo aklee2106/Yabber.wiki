@@ -1,4 +1,5 @@
- ```{
+ ```
+{
   entities: {
     posts: {
       1: {
@@ -39,14 +40,28 @@
       }
     },
     groups: {
- }
+      10: {
+        id: 10,
+        admin_id: 25,
+        name: "Human Resources Team Page",  
+        about: "All things HR!"
+      },
+      11: {
+        id: 11,
+        admin_id: 2,
+        name: "Finance", 
+        about: "This group is reserved for the finance team."
+      },
+    }
   },
   ui: {
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: ["Incorrect username/password combination",],
+    signup: ["That looks like a personal email address",],
+    postForm: ["Post body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+
+  session: { currentUserId: 2 }
 }
