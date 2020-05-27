@@ -5,6 +5,6 @@ Scammer Design Documents
 * [Schema](https://github.com/aklee2106/Scammer/wiki/Schema)
 * [Sample State](https://github.com/aklee2106/Yakker/wiki/Sample-State)
 * Frontend routes and components
-* Backend routes
+* [Backend routes](https://github.com/aklee2106/Yabber/wiki/Backend-Routes)
 
 
