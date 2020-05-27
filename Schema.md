@@ -30,6 +30,7 @@
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
+| 'admin_id`   | integer.  | not null, indexed, foreign key| 
 | `created_at` | string    | not null              |
 | `updated_at` | string    | not null              |
 
@@ -39,5 +40,13 @@
 | `id`         | integer   | not null, primary key          |
 | `user_id`    | integer    | not null, indexed, foreign key |
 | `post_id`    | integer   | not null, indexed, foreign key |
+| `created_at` | string    | not null                       |
+| `updated_at` | string    | not null                       |
+
+### `users_groups` 
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `user`       | has_many  | not null, indexed              |
+| `groups`     | has_many  | not null, indexed              |
 | `created_at` | string    | not null                       |
 | `updated_at` | string    | not null                       |
