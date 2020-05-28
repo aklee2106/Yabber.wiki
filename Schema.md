@@ -21,7 +21,7 @@
 | `id`             | integer   | not null, primary key |
 | `body`             | string   | not null, primary key |
 | `author_id`        | integer   | not null, foreign key |
-| `parent_post_id` | integer   | foreign key           |
+| `parent_convo_id` | integer   | foreign key           |
 | `group_id`        | integer   | foreign key           |
 | `created_at`     | string    | not null              |
 | `updated_at`     | string    | not null              |
