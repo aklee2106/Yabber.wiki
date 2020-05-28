@@ -15,7 +15,7 @@
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-### `posts`
+### `conversations`
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | `id`             | integer   | not null, primary key |
@@ -43,7 +43,7 @@
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |  
 | `user_id`    | integer    | not null, indexed, foreign key |
-| `post_id`    | integer   | not null, indexed, foreign key |
+| `conversation_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | string    | not null                       |
 | `updated_at` | string    | not null                       |
 
