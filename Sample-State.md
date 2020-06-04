@@ -7,20 +7,23 @@
         body: "Do we get Memorial Day off?",
         author_id: 2,
         parent_post_id: null,
-        group_id: 4
+        group_id: 4,
+        liker_ids: [2, 25]
       },
       190: {
         id: 190,
         body: "Hey all, here are the project specs for the new product launch targeting gen z shoppers.",
         author_id: 25,
         parent_post_id: null,
-        group_id: 3
+        group_id: 3,
+        liker_ids: [2],
       },
       3: {
         id: 3,
         body: "yes, we get Memorial Day off.",
         parent_post_id: 1,
-        group_id: 4
+        group_id: 4,
+        liker_ids: []
       }
     },
     users: {
