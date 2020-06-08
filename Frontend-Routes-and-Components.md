@@ -11,7 +11,6 @@ The following routes, defined in `App` will render components in the main compon
   * `Splash`
 * `/login`
   * `SessionForm`
-  *  REDIRECT to `login.microsoftonline.com`
 * `/signup`
   * `SessionForm`
 * `/:network_id`
@@ -19,12 +18,11 @@ The following routes, defined in `App` will render components in the main compon
 * `/users/:user_id`
   * `ProfileComponent`
   * `PostIndexItem`
+* ``/users/:user_id`
+  * Edit user profile page
 * `/groups/conversations/new`
-  * PostForm
 * `/groups/conversations/:conversation_id/edit`
-  * PostForm
 * `/groups/new`
-  * GroupForm
 
 
 
