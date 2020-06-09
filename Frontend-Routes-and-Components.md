@@ -18,7 +18,7 @@ The following routes, defined in `App` will render components in the main compon
 * `/users/:user_id`
   * `ProfileComponent`
   * `PostIndexItem`
-* ``/users/:user_id`
+* `/users/:user_id`
   * Edit user profile page
 * `/groups/conversations/new`
 * `/groups/conversations/:conversation_id/edit`
