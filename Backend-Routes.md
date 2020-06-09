@@ -15,9 +15,9 @@
 * `DELETE/api/session` - log out
 
 ### `posts`
-* `GET/api/groups/posts` - returns all posts filtered by the group user is in
+* `GET/api/groups/:group_id/posts` - returns all posts filtered by the group user is in
 * `GET/api/posts/:id` - returns a specific post
-* `POST/api/groups/posts/` - creates a post (to a specific group)
+* `POST/api/groups/:group_id/post/` - creates a post (to a specific group)
 * `PATCH/api/posts/:id` - edit a post
 * `DELETE/api/posts/:id` - remove a post
 
